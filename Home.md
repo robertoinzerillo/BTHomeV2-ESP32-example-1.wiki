@@ -16,3 +16,5 @@ Requirements:
 [ESP32](https://www.espressif.com/en/products/socs/esp32) is an MCU with integrated Wi-Fi and Bluetooth connectivity.
 
 Running this code makes it extremely simple to integrate remote sensors into home IoT infrastructures like [Home Assistant](https://www.home-assistant.io/).
+
+This example code is the result of many contributors who offered their time and expertise, for which I'm very grateful to 😃
