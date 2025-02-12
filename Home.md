@@ -14,3 +14,5 @@ Requirements:
 [BTHome](https://bthome.io/) is an open standard for broadcasting sensor data and button presses over Bluetooth LE.
 
 [ESP32](https://www.espressif.com/en/products/socs/esp32) is an MCU with integrated Wi-Fi and Bluetooth connectivity.
+
+Running this code makes it extremely simple to integrate remote sensors into home IoT infrastructures like [Home Assistant](https://www.home-assistant.io/).
