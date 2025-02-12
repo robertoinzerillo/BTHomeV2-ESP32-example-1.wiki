@@ -1,4 +1,4 @@
-# BTHome Example running on ESP32 - based on NimBLE-Arduino library v2
+# BTHome Example running on ESP32 based on NimBLE-Arduino library v2
 
 This repository is based on a fork of [Cuddon's code](https://github.com/Cuddon/BTHomeV2-ESP32-example).
 
