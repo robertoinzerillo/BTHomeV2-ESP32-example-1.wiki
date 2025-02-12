@@ -9,3 +9,8 @@ Requirements:
 * Arduino IDE
 * NimBLE-Arduino library
 * ESP32 board
+
+
+[BTHome](https://bthome.io/) is an open standard for broadcasting sensor data and button presses over Bluetooth LE.
+
+[ESP32](https://www.espressif.com/en/products/socs/esp32) is an MCU with integrated Wi-Fi and Bluetooth connectivity.
