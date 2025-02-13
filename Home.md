@@ -18,3 +18,9 @@ Requirements:
 Running this code makes it extremely simple to integrate remote sensors into home IoT infrastructures like [Home Assistant](https://www.home-assistant.io/).
 
 This example code is the result of many contributors who offered their time and expertise, for which I'm very grateful to 😃
+
+What is going to be shared on this repository is intended to be of use to anyone threading their first steps at c++ programming on Arduino with a specific interest in BTHome.
+
+***
+
+Beware, this is a work in progress that just started. More code and documentation is going to be published in the near future.
